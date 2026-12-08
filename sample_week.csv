@@ -1,0 +1,30 @@
+EventFlow,1
+O,O2001,Ava Thompson
+O,O2002,Noah Patel
+O,O2003,Mia Nguyen
+R,B1.201,B1,60,projector;accessible,Regular
+A,B1.201,Mon,9;10;11;12;13;14;15;16;17
+A,B1.201,Tue,9;10;11;12;13;14;15;16;17
+A,B1.201,Wed,9;10;11;12;13;14;15;16;17
+A,B1.201,Thu,9;10;11;12;13;14;15;16;17
+A,B1.201,Fri,9;10;11;12;13;14;15;16;17
+R,B1.310,B1,28,lab;projector,Block
+A,B1.310,Mon,9;10;11;12;13;14;15;16;17
+A,B1.310,Tue,9;10;11;12;13;14;15;16;17
+A,B1.310,Wed,9;10;11;12;13;14;15;16;17
+A,B1.310,Thu,9;10;11;12;13;14;15;16;17
+A,B1.310,Fri,9;10;11;12;13;14;15;16;17
+R,C2.105,C2,120,projector;stage;accessible,Regular
+A,C2.105,Mon,9;10;11;12;13;14;15;16;17
+A,C2.105,Tue,9;10;11;12;13;14;15;16;17
+A,C2.105,Wed,9;10;11;12;13;14;15;16;17
+A,C2.105,Thu,9;10;11;12;13;14;15;16;17
+A,C2.105,Fri,9;10;11;12;13;14;15;16;17
+E,EV101,Welcome Briefing,O2001,80,projector,2,Regular,
+E,EV102,Robotics Lab Intro,O2001,25,lab;projector,3,Block,
+E,EV103,Robotics Showcase,O2001,100,projector;stage,2,Regular,EV102
+E,EV201,Entrepreneurship 101,O2002,50,projector,1,Regular,
+B,EV102,B1.310,Tue,9
+B,EV103,C2.105,Wed,10
+S,EV102,scheduled
+S,EV103,scheduled
